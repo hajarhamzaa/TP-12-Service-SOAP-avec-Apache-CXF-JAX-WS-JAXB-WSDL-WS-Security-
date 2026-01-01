@@ -1,0 +1,10 @@
+C:\Users\hajar\Desktop\TP 12  Service SOAP avec Apache CXF (JAX-WS, JAXB, WSDL, WS-Security)\soap-cxf-service\src\main\java\com\acme\cxf\client\ClientDemo.java
+C:\Users\hajar\Desktop\TP 12  Service SOAP avec Apache CXF (JAX-WS, JAXB, WSDL, WS-Security)\soap-cxf-service\src\main\java\com\acme\cxf\api\HelloService.java
+C:\Users\hajar\Desktop\TP 12  Service SOAP avec Apache CXF (JAX-WS, JAXB, WSDL, WS-Security)\soap-cxf-service\src\main\java\com\acme\cxf\SecureServer.java
+C:\Users\hajar\Desktop\TP 12  Service SOAP avec Apache CXF (JAX-WS, JAXB, WSDL, WS-Security)\soap-cxf-service\src\main\java\com\acme\cxf\client\SecureClientDemo.java
+C:\Users\hajar\Desktop\TP 12  Service SOAP avec Apache CXF (JAX-WS, JAXB, WSDL, WS-Security)\soap-cxf-service\src\main\java\com\acme\cxf\security\ClientPasswordCallback.java
+C:\Users\hajar\Desktop\TP 12  Service SOAP avec Apache CXF (JAX-WS, JAXB, WSDL, WS-Security)\soap-cxf-service\src\main\java\com\acme\cxf\impl\HelloServiceImpl.java
+C:\Users\hajar\Desktop\TP 12  Service SOAP avec Apache CXF (JAX-WS, JAXB, WSDL, WS-Security)\soap-cxf-service\src\main\java\com\acme\cxf\client\UnauthenticatedClientDemo.java
+C:\Users\hajar\Desktop\TP 12  Service SOAP avec Apache CXF (JAX-WS, JAXB, WSDL, WS-Security)\soap-cxf-service\src\main\java\com\acme\cxf\security\UTPasswordCallback.java
+C:\Users\hajar\Desktop\TP 12  Service SOAP avec Apache CXF (JAX-WS, JAXB, WSDL, WS-Security)\soap-cxf-service\src\main\java\com\acme\cxf\model\Person.java
+C:\Users\hajar\Desktop\TP 12  Service SOAP avec Apache CXF (JAX-WS, JAXB, WSDL, WS-Security)\soap-cxf-service\src\main\java\com\acme\cxf\Server.java
