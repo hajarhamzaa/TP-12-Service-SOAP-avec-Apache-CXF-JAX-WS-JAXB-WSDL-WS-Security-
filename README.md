@@ -77,16 +77,6 @@ Bonjour, ClientSécurisé
 Ada Lovelace
 ```
 
-### Client non authentifié (doit échouer)
-```bash
-java -cp "target/classes;target/dependency/*" com.acme.cxf.client.UnauthenticatedClientDemo
-```
-Résultat attendu :
-```
-Appel non authentifié (doit échouer):
-ERREUR ATTENDUE: A security error was encountered when verifying the message
-```
-
 ## Test avec SoapUI
 
 1. Importer le WSDL : http://localhost:8081/services/hello?wsdl
@@ -116,11 +106,4 @@ ERREUR ATTENDUE: A security error was encountered when verifying the message
 - **WS-Security** : Authentification UsernameToken
 - **Jetty** : Serveur HTTP embarqué
 
-## Bonnes pratiques appliquées
 
-- Séparation des préoccupations (api, impl, model, security)
-- Configuration de sécurité via intercepteurs CXF
-- Tests unitaires avec clients authentifiés/non authentifiés
-- Documentation complète des endpoints
-
-Le TP est **complètement terminé** et fonctionnel !
